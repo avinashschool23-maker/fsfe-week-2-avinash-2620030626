@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Registration</title>
+
+<style>
+body {
+font-family: Arial;
+background-color: #f2f5fa;
+}
+
+.container {
+width: 450px;
+margin: 50px auto;
+padding: 25px;
+background-color: white;
+border: 1px solid #ddd;
+border-radius: 10px;
+box-shadow: 0 2px 8px #ccc;
+}
+
+h2 {
+text-align: center;
+color: #333;
+}
+
+label {
+display: block;
+margin-top: 15px;
+font-weight: bold;
+}
+
+input[type="text"], select {
+width: 100%;
+padding: 12px;
+margin-top: 8px;
+box-sizing: border-box;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+
+.gender input {
+margin: 10px;
+}
+
+button {
+width: 100%;
+padding: 12px;
+margin-top: 20px;
+background-color: blue;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Event Registration</h2>
+
+<form>
+
+<label>Name</label>
+<input type="text" name="name"
+placeholder="Enter your name"
+required minlength="3"
+maxlength="30"
+pattern="[A-Za-z ]+">
+
+<label>Gender</label>
+
+<div class="gender">
+<input type="radio" name="gender"
+value="Male" required> Male
+<br>
+
+<input type="radio" name="gender"
+value="Female"> Female
+</div>
+
+<label>Select Event</label>
+
+<select name="event" required>
+<option value="">Choose Event</option>
+<option value="Coding">Coding Competition</option>
+<option value="Dance">Dance Competition</option>
+<option value="Music">Music Event</option>
+<option value="Sports">Sports Event</option>
+</select>
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
